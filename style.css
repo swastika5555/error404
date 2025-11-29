@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+header {
+  position: fixed;
+  width: 100%;
+  background: rgba(0,0,0,0.6);
+  z-index: 10;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  color: #fff;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+
+.menu-btn {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: url("https://picsum.photos/id/1022/1600/900") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-content h2 {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+.btn {
+  display: inline-block;
+  background: #ff7b00;
+  color: #fff;
+  padding: 12px 22px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+/* Sections */
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.destinations, .about, .contact {
+  padding: 70px 50px;
+}
+
+.dest-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+  gap: 25px;
+}
+
+.dest-card {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.dest-card img {
+  width: 100%;
+}
+
+.dest-card h3 {
+  padding: 15px;
+  font-size: 22px;
+}
+
+.dest-card p {
+  padding: 0 15px 15px;
+  font-size: 15px;
+}
+
+/* About Section */
+.about p {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+  font-size: 18px;
+}
+
+/* Contact */
+.contact-form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input, .contact-form textarea {
+  padding: 12px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+}
+
+footer {
+  background: #111;
+  color: #ccc;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Mobile Responsive */
+@media(max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #222;
+    width: 200px;
+    flex-direction: column;
+    padding: 20px;
+    display: none;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+}

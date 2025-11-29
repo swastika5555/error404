@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ladakh - Dark Theme Minimal Page</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #555151;
+            color: #fff;
+        }
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: #1a1a1a;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+        h2 {
+            border-left: 5px solid #00bcd4;
+            padding-left: 10px;
+            font-size: 1.8rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .card {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+            transition: 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 15px rgba(0, 188, 212, 0.5);
+        }
+        .card h3 {
+            margin: 0 0 10px;
+            color: #00bcd4;
+        }
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+            h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Ladakh – Famous Food, Dance & Places</h1>
+        <p>Minimal • Dark Theme • Responsive</p>
+    </header>
+
+    <section>
+        <h2>🍲 Famous Foods</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Thukpa</h3>
+                <p>A comforting noodle soup widely enjoyed across Ladakh.</p>
+            </div>
+            <div class="card">
+                <h3>Skyu</h3>
+                <p>A traditional Ladakhi stew made with wheat dough and vegetables.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>💃 Famous Dances</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Cham Dance</h3>
+                <p>A vibrant masked dance performed during monasteries’ festivals.</p>
+            </div>
+            <div class="card">
+                <h3>Jabro Dance</h3>
+                <p>A traditional group dance of the Changthang region.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>📍 Famous Places</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Pangong Lake</h3>
+                <p>One of the most beautiful high-altitude lakes with crystal blue water.</p>
+            </div>
+            <div class="card">
+                <h3>Nubra Valley</h3>
+                <p>A breathtaking valley known for sand dunes and double-humped camels.</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
